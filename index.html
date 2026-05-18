@@ -2,299 +2,411 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fashion Blog</title>
-    <link rel="stylesheet" href="style.css">
+
+    <title>Jane Fashion Blog</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Oswald:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-    <!-- Social Navigation Bar -->
+    <!-- Navigation -->
     <nav class="social-bar">
+
         <a href="#"><i class="fa fa-facebook-official"></i></a>
+
         <a href="#"><i class="fa fa-instagram"></i></a>
+
         <a href="#"><i class="fa fa-snapchat"></i></a>
+
         <a href="#"><i class="fa fa-flickr"></i></a>
+
         <a href="#"><i class="fa fa-twitter"></i></a>
+
         <a href="#"><i class="fa fa-linkedin"></i></a>
-        <a href="#" class="search-icon"><i class="fa fa-search"></i></a>
+
+        <a href="#" class="search-icon">
+            <i class="fa fa-search"></i>
+        </a>
+
     </nav>
 
-    <div class="site-wrapper">
+    <!-- Header -->
+    <header class="site-header">
 
-        <!-- Site Header -->
-        <header class="site-header">
-            <h1>JANE BLOGLIFE</h1>
-            <p>Welcome to the blog of <span class="tag">Jane's world</span></p>
-        </header>
+        <h1>JANE BLOG</h1>
 
-        <!-- Hero Image -->
-        <div class="hero" id="home">
-            <img src="images/image.png" alt="Fashion Blog Hero">
-            <div class="hero-text">
-                <h2>Jane's</h2>
-                <h1>FASHION BLOG</h1>
-                <a href="#subscribe-section" class="btn btn-light">SUBSCRIBE</a>
+        <p>
+            Welcome to the blog of
+            <span class="active-tag">Jane's world</span>
+        </p>
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <img src="images/image.png" alt="Fashion Blog">
+
+        <div class="hero-text">
+
+            <h2>Jane's</h2>
+
+            <h1>FASHION BLOG</h1>
+
+            <button class="hero-btn">
+                SUBSCRIBE
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Main Layout -->
+    <div class="main-grid">
+
+        <!-- Left Side -->
+        <main class="blog-posts">
+
+            <!-- Post 1 -->
+            <article class="blog-card">
+
+                <div class="post-header">
+
+                    <h3>TITLE HEADING</h3>
+
+                    <p>
+                        Title description,
+                        <span class="opacity">May 2, 2016</span>
+                    </p>
+
+                </div>
+
+                <img src="images/image copy.png" alt="Fashion Girl">
+
+                <div class="post-content">
+
+                    <p>
+                        <strong>More Hats!</strong>
+                        I am crazy about hats these days. Lorem ipsum dolor sit amet,
+                        consectetur adipiscing elit.
+                    </p>
+
+                    <p>
+                        Sunt in culpa qui officia deserunt mollit anim id est laborum
+                        consectetur adipiscing elit.
+                    </p>
+
+                </div>
+
+                <div class="post-footer">
+
+                    <button class="btn btn-light">
+                        READ MORE »
+                    </button>
+
+                    <button class="btn btn-dark">
+                        Comments <span class="badge">1</span>
+                    </button>
+
+                </div>
+
+            </article>
+
+            <!-- Post 2 -->
+            <article class="blog-card">
+
+                <div class="post-header">
+
+                    <h3>TITLE HEADING</h3>
+
+                    <p>
+                        Title description,
+                        <span class="opacity">April 23, 2016</span>
+                    </p>
+
+                </div>
+
+                <img src="images/image copy 3.png" alt="Fashion Men">
+
+                <div class="post-content">
+
+                    <p>
+                        <strong>Hats!</strong>
+                        The trend this summer is hats for men!
+                    </p>
+
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Sed vitae justo condimentum.
+                    </p>
+
+                </div>
+
+                <div class="post-footer">
+
+                    <button class="btn btn-light">
+                        READ MORE »
+                    </button>
+
+                    <button class="btn btn-dark">
+                        Comments <span class="badge">2</span>
+                    </button>
+
+                </div>
+
+            </article>
+
+            <!-- Post 3 -->
+            <article class="blog-card">
+
+                <div class="post-header">
+
+                    <h3>TITLE HEADING</h3>
+
+                    <p>
+                        Title description,
+                        <span class="opacity">April 7, 2016</span>
+                    </p>
+
+                </div>
+
+                <img src="images/image copy 4.png" alt="Runway">
+
+                <div class="post-content">
+
+                    <p>
+                        <strong>Don't miss!</strong>
+                        The runway in New York this weekend is going to be legendary.
+                    </p>
+
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Sed vitae justo condimentum.
+                    </p>
+
+                </div>
+
+                <div class="post-footer">
+
+                    <button class="btn btn-light">
+                        READ MORE »
+                    </button>
+
+                    <button class="btn btn-dark">
+                        Comments <span class="badge">3</span>
+                    </button>
+
+                </div>
+
+            </article>
+
+        </main>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <!-- About -->
+            <div class="sidebar-card">
+
+                <img src="images/image copy 5.png" alt="Jane" class="about-photo">
+
+                <div class="about-text">
+
+                    <h4>My Name</h4>
+
+                    <p>
+                        Just me, myself and I, exploring the universe of fashion.
+                        I want to share my world with you.
+                    </p>
+
+                </div>
+
             </div>
-        </div>
 
-        <!-- Main Grid -->
-        <div class="main-grid">
+            <!-- Popular Posts -->
+            <div class="sidebar-card">
 
-            <!-- Blog Entries -->
-            <main class="blog-entries">
+                <div class="sidebar-title">
+                    <h4>Popular Posts</h4>
+                </div>
 
-                <!-- Entry 1 -->
-                <article class="blog-card">
-                    <div class="entry-header">
-                        <h3>TITLE HEADING</h3>
-                        <p class="entry-meta">Title description, <span class="muted">May 2, 2016</span></p>
-                    </div>
-                    <img src="images/image copy.png" alt="Girl Hat">
-                    <div class="entry-body">
-                        <p><strong>More Hats!</strong> I am crazy about hats these days. Some text about this blog
-                            entry. Fashion fashion and mauris neque quam, fermentum ut nisl vitae, convallis maximus
-                            nisl. Sed mattis nunc id lorem euismod placerat. Vivamus porttitor magna enim, ac accumsan
-                            tortor cursus at. Phasellus sed ultricies mi non congue ullam corper. Praesent tincidunt sed
-                            tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida
-                            diam non fringilla.</p>
-                        <p>Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit,
-                            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-                            quis nostrud exercitation ullamco.</p>
-                    </div>
-                    <div class="entry-actions">
-                        <button class="btn btn-outline like-btn">
-                            <i class="fa fa-thumbs-up"></i> Like
-                        </button>
-                        <button class="btn btn-dark replies-btn">
-                            Replies &nbsp;<span class="badge">1</span>
-                        </button>
-                    </div>
-                    <div class="replies">
-                        <hr>
-                        <div class="reply">
-                            <img src="images/image copy 2.png" alt="George">
-                            <div>
-                                <h4>George <span class="muted reply-date">May 3, 2015, 6:32 PM</span></h4>
-                                <p>Great blog post! Following</p>
-                            </div>
+                <ul class="popular-posts">
+
+                    <li>
+
+                        <img src="images/image copy 6.png" alt="Denim">
+
+                        <div>
+
+                            <span class="post-name">Denim</span>
+
+                            <span class="post-info">Sed mattis nunc</span>
+
                         </div>
-                    </div>
-                </article>
 
-                <hr class="entry-divider">
+                    </li>
 
-                <!-- Entry 2 -->
-                <article class="blog-card">
-                    <div class="entry-header">
-                        <h3>TITLE HEADING</h3>
-                        <p class="entry-meta">Title description, <span class="muted">April 23, 2016</span></p>
-                    </div>
-                    <img src="images/image copy 3.png" alt="Men in Hats">
-                    <div class="entry-body">
-                        <p><strong>Hats!</strong> The trend this summer is hats for men!</p>
-                        <p>Some text about this blog entry. Fashion fashion and mauris neque quam, fermentum ut nisl
-                            vitae, convallis maximus nisl. Sed mattis nunc id lorem euismod placerat. Vivamus porttitor
-                            magna enim, ac accumsan tortor cursus at. Phasellus sed ultricies mi non congue ullam
-                            corper.
-                            Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae,
-                            ultricies congue gravida diam non fringilla.</p>
-                    </div>
-                    <div class="entry-actions">
-                        <button class="btn btn-outline like-btn">
-                            <i class="fa fa-thumbs-up"></i> Like
-                        </button>
-                        <button class="btn btn-dark replies-btn">
-                            Replies &nbsp;<span class="badge">2</span>
-                        </button>
-                    </div>
-                </article>
+                    <li>
 
+                        <img src="images/image copy 7.png" alt="Sweaters">
 
+                        <div>
 
-                <!-- Entry 3 -->
-                <article class="blog-card">
-                    <div class="entry-header">
-                        <h3>TITLE HEADING</h3>
-                        <p class="entry-meta">Title description, <span class="muted">April 7, 2016</span></p>
-                    </div>
-                    <img src="images/image copy 4.png" alt="Runway">
-                    <div class="entry-body">
-                        <p><strong>Don't miss!</strong> The runway in New York City this weekend is gonna be
-                            legendary!
-                        </p>
-                        <p>Some text about this blog entry. Fashion fashion and mauris neque quam, fermentum ut nisl
-                            vitae, convallis maximus nisl. Sed mattis nunc id lorem euismod placerat. Vivamus
-                            porttitor
-                            magna enim, ac accumsan tortor cursus at. Phasellus sed ultricies mi non congue ullam
-                            corper.
-                            Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus
-                            vitae,
-                            ultricies congue gravida diam non fringilla.</p>
-                    </div>
-                    <div class="entry-actions">
-                        <button class="btn btn-outline like-btn">
-                            <i class="fa fa-thumbs-up"></i> Like
-                        </button>
-                        <button class="btn btn-dark replies-btn">
-                            Replies &nbsp;<span class="badge">3</span>
-                        </button>
-                    </div>
-                </article>
+                            <span class="post-name">Sweaters</span>
 
-            </main>
+                            <span class="post-info">Praes tinci sed</span>
 
-            <!-- Sidebar -->
-            <aside class="sidebar">
+                        </div>
 
-                <!-- About -->
-                <div class="sidebar-card">
-                    <img src="images/image copy 5.png" alt="Jane" class="about-photo">
-                    <div class="sidebar-card-body dark">
-                        <h4>My Name</h4>
-                        <p>Just me, myself and I, exploring the universe of unknownment. I have a heart of love and an
-                            interest of lorem ipsum and mauris neque quam blog. I want to share my world with you.</p>
-                    </div>
+                    </li>
+
+                    <li>
+
+                        <img src="images/image copy 8.png" alt="Workshop">
+
+                        <div>
+
+                            <span class="post-name">Workshop</span>
+
+                            <span class="post-info">Ultricies congue</span>
+
+                        </div>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Tags -->
+            <div class="sidebar-card">
+
+                <div class="sidebar-title">
+                    <h4>Tags</h4>
                 </div>
 
-                <hr>
+                <div class="tags">
 
-                <!-- Popular Posts -->
-                <div class="sidebar-card">
-                    <div class="sidebar-card-title dark">
-                        <h4>Popular Posts</h4>
-                    </div>
-                    <ul class="post-list">
-                        <li>
-                            <img src="images/image copy 6.png" alt="Denim">
-                            <div>
-                                <span class="post-title">Denim</span>
-                                <span class="post-sub">Sed mattis nunc</span>
-                            </div>
-                        </li>
-                        <li>
-                            <img src="images/image copy 7.png" alt="Sweaters">
-                            <div>
-                                <span class="post-title">Sweaters</span>
-                                <span class="post-sub">Praes tinci sed</span>
-                            </div>
-                        </li>
-                        <li>
-                            <img src="images/image copy 8.png" alt="Workshop">
-                            <div>
-                                <span class="post-title">Workshop</span>
-                                <span class="post-sub">Ultricies congue</span>
-                            </div>
-                        </li>
-                        <li>
-                            <img src="images/image copy 6.png" alt="Trends" class="sepia">
-                            <div>
-                                <span class="post-title">Trends</span>
-                                <span class="post-sub">Lorem ipsum dipsum</span>
-                            </div>
-                        </li>
-                    </ul>
+                    <span class="tag active">Fashion</span>
+                    <span class="tag">New York</span>
+                    <span class="tag">London</span>
+                    <span class="tag">Hats</span>
+                    <span class="tag">Norway</span>
+                    <span class="tag">Sweaters</span>
+                    <span class="tag">Ideas</span>
+                    <span class="tag">Deals</span>
+                    <span class="tag">Accessories</span>
+                    <span class="tag">News</span>
+
                 </div>
 
-                <hr>
+            </div>
 
-                <!-- Ad -->
-                <div class="sidebar-card">
-                    <div class="sidebar-card-title dark">
-                        <h4>Advertise</h4>
-                    </div>
-                    <div class="ad-box">
-                        <span>Your AD Here</span>
-                    </div>
+            <!-- Inspiration -->
+            <div class="sidebar-card">
+
+                <div class="sidebar-title">
+                    <h4>Inspiration</h4>
                 </div>
 
-                <hr>
+                <div class="inspiration-grid">
 
-                <!-- Tags -->
-                <div class="sidebar-card">
-                    <div class="sidebar-card-title dark">
-                        <h4>Tags</h4>
-                    </div>
-                    <div class="tags-box">
-                        <span class="tag dark">Fashion</span>
-                        <span class="tag">New York</span>
-                        <span class="tag">London</span>
-                        <span class="tag">Hats</span>
-                        <span class="tag">Norway</span>
-                        <span class="tag">Sweaters</span>
-                        <span class="tag">Ideas</span>
-                        <span class="tag">Deals</span>
-                        <span class="tag">Accessories</span>
-                        <span class="tag">News</span>
-                        <span class="tag">Clothing</span>
-                        <span class="tag">Shopping</span>
-                        <span class="tag">Jeans</span>
-                        <span class="tag">Trends</span>
-                    </div>
+                    <img src="images/image copy 9.png" alt="Inspiration">
+
+                    <img src="images/image copy 10.png" alt="Inspiration">
+
+                    <img src="images/image copy 11.png" alt="Inspiration">
+
+                    <img src="images/image copy 12.png" alt="Inspiration">
+
                 </div>
 
-                <hr>
+            </div>
 
-                <!-- Inspiration -->
-                <div class="sidebar-card">
-                    <div class="sidebar-card-title dark">
-                        <h4>Inspiration</h4>
-                    </div>
-                    <div class="inspiration-grid">
-                        <img src="images/image copy 9.png" alt="Jeans">
-                        <img src="images/image copy 10.png" alt="Hat" class="grayscale">
-                        <img src="images/image copy 11.png" alt="Team">
-                        <img src="images/image copy 12.png" alt="Team">
-                    </div>
+            <!-- Follow Me -->
+            <div class="sidebar-card">
+
+                <div class="sidebar-title">
+                    <h4>Follow Me</h4>
                 </div>
 
-                <hr>
+                <div class="follow-icons">
 
-                <!-- Follow Me -->
-                <div class="sidebar-card">
-                    <div class="sidebar-card-title dark">
-                        <h4>Follow Me</h4>
-                    </div>
-                    <div class="social-icons">
-                        <i class="fa fa-facebook-official"></i>
-                        <i class="fa fa-instagram"></i>
-                        <i class="fa fa-snapchat"></i>
-                        <i class="fa fa-pinterest-p"></i>
-                        <i class="fa fa-twitter"></i>
-                        <i class="fa fa-linkedin"></i>
-                    </div>
+                    <i class="fa fa-facebook-official"></i>
+
+                    <i class="fa fa-instagram"></i>
+
+                    <i class="fa fa-snapchat"></i>
+
+                    <i class="fa fa-pinterest-p"></i>
+
+                    <i class="fa fa-twitter"></i>
+
+                    <i class="fa fa-linkedin"></i>
+
                 </div>
 
-                <hr>
+            </div>
 
-                <!-- Subscribe -->
-                <div class="sidebar-card" id="subscribe-section">
-                    <div class="sidebar-card-title dark">
-                        <h4>Subscribe</h4>
-                    </div>
-                    <div class="subscribe-box">
-                        <p>Enter your e-mail below and get notified on the latest blog posts.</p>
-                        <input type="email" placeholder="Enter e-mail">
-                        <button class="btn btn-red btn-block">Subscribe</button>
-                    </div>
+            <!-- Subscribe -->
+            <div class="sidebar-card">
+
+                <div class="sidebar-title">
+                    <h4>Subscribe</h4>
                 </div>
 
-            </aside>
+                <div class="subscribe-box">
 
-        </div>
-        <!-- End Main Grid -->
+                    <p>
+                        Enter your e-mail below and get notified on the latest blog posts.
+                    </p>
+
+                    <input type="email" placeholder="Enter e-mail">
+
+                    <button class="subscribe-btn">
+                        Subscribe
+                    </button>
+
+                </div>
+
+            </div>
+
+        </aside>
 
     </div>
-    <!-- End Site Wrapper -->
 
     <!-- Footer -->
     <footer class="site-footer">
-        <a href="#home" class="btn btn-dark">
-            <i class="fa fa-arrow-up"></i> To the top
+
+        <a href="#home" class="footer-btn">
+
+            <i class="fa fa-arrow-up"></i>
+
+            To the top
+
         </a>
+
         <p>Powered by Marquise</p>
+
     </footer>
 
 </body>
